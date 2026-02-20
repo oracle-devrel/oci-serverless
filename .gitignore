@@ -31,3 +31,26 @@ Temporary Items
 .crt
 .csr
 .pem
+
+# Go build  
+**/bin/
+**/vendor/
+
+# Editor
+*.swp
+*.swo
+.idea/
+.vscode/
+.DS_Store 
+
+# Debug
+*.log
+
+# Local Terraform variable overrides
+**/.terraform.lock.hcl 
+**/terraform_local.tfvars  
+**/.terraform*
+
+*.tfstate
+*.tfstate.backup
+**/__pycache__/
