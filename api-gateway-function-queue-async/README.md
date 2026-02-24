@@ -127,7 +127,7 @@ Before you begin, ensure you have the following:
    functions = {
      "place-order" = {
        source_image = "<post_order_repository_path>:1"
-       path         = "place-order"
+       path         = "/order"
        config       = {}
      }
    }
@@ -155,7 +155,7 @@ Before you begin, ensure you have the following:
 
 8. **Test the API**:
    ```bash
-   curl -X POST https://<api_gateway_endpoint>/order \
+   curl -X POST https://<api_gateway_endpoint>/api/order \
      -H "Content-Type: application/json" \
      -d '{
        "data": {
