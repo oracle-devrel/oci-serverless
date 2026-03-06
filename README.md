@@ -20,14 +20,18 @@ Explore a variety of practical resources, including:
  * Logging: Examples of Function integration with logging
 
 ## 📂 Repository Structure
+<pre>
+<code>
 oci-serverless-samples/
 │
-├── <serverless services/integrations>/
-│   ├── functions/
-│   └── terraform/
+├── &lt;serverless services/integrations&gt;/
+│ ├── functions/
+│ └── terraform/
 ├── terraform/
-│   └── modules
+│ └── modules/
 └── README.md
+</code>
+</pre>
 This structure would evolve potentially as more samples are added.
 
 ## 🏁 Getting Started
