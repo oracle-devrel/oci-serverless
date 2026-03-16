@@ -14,7 +14,7 @@ This initiative supports our strategic goal of simplifying cloud migration and a
 Explore a variety of practical resources, including:
 
  * Oracle Functions (Fn Project): Examples in Python, Node.js, Java, and more.
- * OCI Queus & Events Service: Samples for message/event-driven automation and integration.
+ * OCI Queues & Events Service: Samples for message/event-driven automation and integration.
  * API Gateway: Blueprints for creating serverless REST APIs and securely exposing functions.
  * Serverless Workflows: Pattern examples combining Functions, Events, and other services.
  * Logging: Examples of Function integration with logging
